@@ -1,0 +1,14 @@
+name = "calomood-proxy"
+main = "worker.js"
+compatibility_date = "2026-12-28"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+DAILY_LIMIT = "10"
+MAX_IMAGE_BYTES = "7340032"
+# Thay bằng domain thật của app, ví dụ https://app.example.com
+ALLOWED_ORIGINS = "https://your-app-domain.example"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT_KV"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
